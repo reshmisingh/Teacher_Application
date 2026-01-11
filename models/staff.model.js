@@ -101,31 +101,31 @@ module.exports = (sequelize, DataTypes) => {
       type: DataTypes.INTEGER,
       allowNull: false
     },
-    is_basic_filled :{
-      type: DataTypes.BOOLEAN,
-    },
-    is_personal_filled :{
-      type: DataTypes.BOOLEAN,
-    },
-    is_social_filled :{
-      type: DataTypes.BOOLEAN,
-    },
-    temp_password_expiry:{
-      type: DataTypes.DATE,
-      allowNull: true
-    },
-     date_of_leaving:{
-      type: DataTypes.DATE,
-      allowNull: true
-    },
-     account_title:{
-      type: DataTypes.STRING,
-      allowNull: true
-    },
-     bank_account_no:{
-      type: DataTypes.STRING,
-      allowNull: true
-    },
+    // is_basic_filled :{
+    //   type: DataTypes.BOOLEAN,
+    // },
+    // is_personal_filled :{
+    //   type: DataTypes.BOOLEAN,
+    // },
+    // is_social_filled :{
+    //   type: DataTypes.BOOLEAN,
+    // },
+    // temp_password_expiry:{
+    //   type: DataTypes.DATE,
+    //   allowNull: true
+    // },
+    //  date_of_leaving:{
+    //   type: DataTypes.DATE,
+    //   allowNull: true
+    // },
+    //  account_title:{
+    //   type: DataTypes.STRING,
+    //   allowNull: true
+    // },
+    //  bank_account_no:{
+    //   type: DataTypes.STRING,
+    //   allowNull: true
+    // },
      bank_name:{
       type: DataTypes.STRING,
       allowNull: true

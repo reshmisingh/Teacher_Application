@@ -175,6 +175,10 @@ exports.saveSocialInfo = async (req, res) => {
 exports.login = async (req, res) => {
   const { email, password } = req.body;
   try {
+    console.log('Login attempt for email12121:', email);
+    //write a code to stop execution remaining code
+    // return res.status(400).json({ message: 'Invalid request hjghghghg' });
+
     const user = await Staff.findOne({ where: { email } });
 
     if (!user) return res.status(404).json({ statusCode: 404, message: "Staff not found" });

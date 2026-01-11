@@ -13,10 +13,12 @@ const bcrypt = require("bcryptjs");
 
 exports.findOne = async (req, res) => {
    try {
+    console.log('inside staff controller:', req.user.id);
     const user = await Staff.findByPk(req.user.id); // ID from decoded token
     if (!user) return res.status(404).json({statusCode: 404, message: "User not found" });
     res.status(200).json({statusCode: 200,data:user});
   } catch (err) {
+    console.log('Error fetching user:', err);
     res.status(500).json({statusCode: 500, message: err.message });
   }
 };
