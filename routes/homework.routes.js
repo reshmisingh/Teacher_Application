@@ -3,8 +3,6 @@ const router = express.Router();
 const homework = require("../controllers/homework.controller.js");
 const authMiddleware = require('../middleware/auth.middleware');
 
-console.log('Homework route file loaded');
-
 // Create homework
 router.post('/homework-create', authMiddleware, homework.createHomework);
 router.post('/homework-list', authMiddleware, homework.listHomework);
