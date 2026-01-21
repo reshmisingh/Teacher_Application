@@ -1,7 +1,7 @@
 module.exports = {
-  HOST: "auth-db546.hstgr.io",
-  USER: "u158165289_office",
-  PASSWORD: "Aayush@9",
+  HOST: "localhost",
+  USER: "root",
+  PASSWORD: "",
   DB: "u158165289_office",
   dialect: "mysql",
   pool: {

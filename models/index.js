@@ -2,7 +2,7 @@ const dbConfig = require("../config/db.config.js");
 const { Sequelize, DataTypes } = require("sequelize");
 
 const sequelize = new Sequelize(dbConfig.DB, dbConfig.USER, dbConfig.PASSWORD, {
-  host: "auth-db546.hstgr.io",
+  host: dbConfig.HOST,
   dialect: dbConfig.dialect,
   pool: dbConfig.pool
 });
